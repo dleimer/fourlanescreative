@@ -4,6 +4,8 @@
   --wine:    #201d8c;   /* Piazza's navy (logo + current site) */
   --wine-dk: #14125e;
   --rose:    #5a57b8;
+  --frost:   #e07c8a;   /* pink frosting from their cakes */
+  --frost-l: #f8dfe1;
   --parch:   #f4ece1;   /* parchment */
   --linen:   #ebdfd0;
   --card:    #fbf6ef;
@@ -81,7 +83,7 @@ h4 { font-family: var(--sans); font-size: 0.74rem; font-weight: 600; letter-spac
 @media (prefers-reduced-motion: reduce) { .stamp { animation: none; } }
 
 /* Strip */
-.strip { background: var(--wine); color: var(--parch); }
+.strip { background: var(--wine); color: var(--parch); border-bottom: 4px solid var(--frost); }
 .strip__inner { display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; padding: 18px 24px; font-size: 0.76rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; text-align: center; }
 
 /* Product grid */
@@ -103,16 +105,16 @@ h4 { font-family: var(--sans); font-size: 0.74rem; font-weight: 600; letter-spac
 .cakes__text h2 { margin-bottom: 1.1rem; }
 .cakes__text > p { margin-bottom: 1.4rem; }
 .chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 1.8rem; }
-.chips li { border: 1px solid var(--rose); color: var(--wine); border-radius: 999px; padding: 4px 14px; font-size: 0.8rem; letter-spacing: 0.06em; }
+.chips li { border: 1px solid var(--frost); background: var(--frost-l); color: var(--wine); border-radius: 999px; padding: 4px 14px; font-size: 0.8rem; letter-spacing: 0.06em; }
 .how { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 2rem; }
 .how div { background: var(--card); border-radius: 14px; padding: 16px; font-size: 0.9rem; line-height: 1.45; }
-.how strong { display: block; font-family: var(--serif); font-size: 2rem; color: var(--wine); line-height: 1; margin-bottom: 6px; }
+.how strong { display: block; font-family: var(--serif); font-size: 2rem; color: var(--frost); line-height: 1; margin-bottom: 6px; }
 
 /* Story */
 .story { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 64px; align-items: center; }
 .story__text h2 { margin-bottom: 1.2rem; }
 .story__text > p { font-size: 1.06rem; margin-bottom: 1.1rem; }
-.community { margin-top: 1.8rem; border-left: 2px solid var(--wine); padding: 4px 0 4px 20px; }
+.community { margin-top: 1.8rem; border-left: 3px solid var(--frost); padding: 4px 0 4px 20px; }
 .community p { color: var(--muted); font-size: 0.95rem; }
 .story__photos { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .story__photos img { border-radius: var(--radius); aspect-ratio: 3 / 4; object-fit: cover; width: 100%; }
@@ -185,3 +187,12 @@ h4 { font-family: var(--sans); font-size: 0.74rem; font-weight: 600; letter-spac
   .header .pill { display: none; }
   .pill--lg { font-size: 0.74rem; }
 }
+
+/* Pink frosting accents */
+#cakes .eyebrow, #story .eyebrow { color: var(--frost); }
+.hero h1 .frost { color: var(--frost); font-style: italic; }
+.cats img { border-color: var(--card); }
+.cats a:hover img { border-color: var(--frost-l); }
+.card__body h3::after { content: ''; display: block; width: 28px; height: 3px; border-radius: 2px; background: var(--frost); margin-top: 8px; }
+.review .stars { color: var(--frost); }
+.footer { border-top: 4px solid var(--frost); }
