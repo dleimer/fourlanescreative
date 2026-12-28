@@ -130,6 +130,9 @@ h3 { font-size: 1.45rem; font-weight: 700; }
 .review--placeholder p { color: var(--muted); font-style: italic; }
 .stars { color: #f5b301; letter-spacing: 3px; font-size: 1.1rem; margin-bottom: 10px; }
 .review p { margin-bottom: 14px; }
+.rating { margin-top: 12px; font-size: 1.05rem; color: var(--muted); }
+.rating strong { font-family: var(--head); font-size: 2rem; color: var(--ink); vertical-align: middle; }
+.rating .stars { display: inline; margin: 0 6px; }
 .review span { font-size: 0.85rem; font-weight: 600; color: var(--muted); }
 .reviews__links { display: flex; gap: 12px; justify-content: center; margin-top: 32px; flex-wrap: wrap; }
 
