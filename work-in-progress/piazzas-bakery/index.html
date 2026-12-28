@@ -8,7 +8,7 @@
   <meta name="description" content="Scratch-made donuts, custom cakes, Italian bread and pastries, baked fresh every morning on Penn Valley Road in Levittown, PA.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,17 +16,14 @@
   <!-- ── Header ─────────────────────────────── -->
   <header class="header">
     <div class="container header__inner">
-      <a href="#top" class="brand" aria-label="Piazza's Bakery home">
-        <img src="assets/logo.png" alt="">
-        <span>Piazza's <em>Bakery</em></span>
-      </a>
+      <a href="#top" class="wordmark" aria-label="Piazza's Bakery home">Piazza's Bakery</a>
       <nav class="header__nav" aria-label="Main">
-        <a href="#baked">What We Bake</a>
+        <a href="#baked">Our Bakes</a>
         <a href="#cakes">Custom Cakes</a>
         <a href="#story">Our Story</a>
         <a href="#visit">Visit</a>
       </nav>
-      <a href="tel:2155477266" class="btn btn--navy">Call (215) 547-7266</a>
+      <a href="tel:2155477266" class="pill">Call to Order <span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
   </header>
 
@@ -34,22 +31,30 @@
 
     <!-- ── Hero ───────────────────────────────── -->
     <section class="hero">
+      <div class="hero__photo" aria-hidden="true">
+        <img src="assets/italian-bread.jpg" alt="">
+      </div>
       <div class="container hero__inner">
         <div class="hero__text">
-          <p class="eyebrow">Penn Valley Road &middot; Levittown, PA</p>
-          <h1>Baked fresh every morning. <em>Made from scratch.</em></h1>
-          <p class="hero__lead">Donuts, custom cakes, Italian bread and pastries from the same family bakery your neighbors have trusted for nearly 40 years.</p>
-          <div class="hero__actions">
-            <a href="#cakes" class="btn btn--pink btn--lg">Order a Custom Cake</a>
-            <a href="#visit" class="btn btn--outline btn--lg">Hours &amp; Directions</a>
-          </div>
-          <p class="hero__hours"><span class="dot"></span> Open Tuesday to Sunday from 6 AM</p>
+          <h1>Baked fresh<br>before the<br>sun comes up.</h1>
+          <p class="hero__lead">Scratch-made donuts, Italian bread and custom cakes.<br>A Levittown family bakery for nearly 40 years.</p>
+          <a href="#baked" class="pill pill--lg">Explore Our Bakes <span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <ul class="cats">
+            <li><a href="#baked"><img src="assets/choc-donut.jpg" alt=""><span>Donuts</span></a></li>
+            <li><a href="#baked"><img src="assets/italian-bread.jpg" alt=""><span>Bread</span></a></li>
+            <li><a href="#baked"><img src="assets/pastries.jpg" alt=""><span>Pastries</span></a></li>
+            <li><a href="#cakes"><img src="assets/cake-birthday.jpg" alt=""><span>Cakes</span></a></li>
+          </ul>
         </div>
-        <figure class="hero__photo">
-          <img src="assets/donuts-case.jpg" alt="A case full of Piazza's scratch-made donuts">
-          <figcaption class="hero__badge"><strong>12+</strong> kinds of scratch-made donuts</figcaption>
-        </figure>
       </div>
+      <svg class="stamp" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><path id="circ" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+        <circle cx="100" cy="100" r="98" fill="#f4ece1" fill-opacity="0.88"/>
+        <circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="100" cy="100" r="56" fill="none" stroke="currentColor" stroke-width="1"/>
+        <text font-size="17" letter-spacing="5"><textPath href="#circ">PIAZZA'S BAKERY &#183; LEVITTOWN, PA &#183;</textPath></text>
+        <text x="100" y="121" text-anchor="middle" class="stamp__p">P</text>
+      </svg>
     </section>
 
     <!-- ── Strip ──────────────────────────────── -->
@@ -128,7 +133,7 @@
             <div><strong>2</strong><span>Pick your size, flavor and design</span></div>
             <div><strong>3</strong><span>Pick it up fresh on the day</span></div>
           </div>
-          <a href="tel:2155477266" class="btn btn--navy btn--lg">Call to Order: (215) 547-7266</a>
+          <a href="tel:2155477266" class="pill pill--lg">Call (215) 547-7266 <span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
         </div>
       </div>
     </section>
@@ -221,7 +226,7 @@
   <!-- ── Footer ─────────────────────────────── -->
   <footer class="footer">
     <div class="container footer__inner">
-      <div class="brand brand--light"><img src="assets/logo.png" alt=""><span>Piazza's <em>Bakery</em></span></div>
+      <p class="wordmark wordmark--light">Piazza's Bakery</p>
       <p>20 Penn Valley Road, Levittown, PA 19054 &middot; <a href="tel:2155477266">(215) 547-7266</a></p>
       <p class="footer__small">&copy; 2026 Piazza's Bakery. Baked fresh daily.</p>
     </div>
